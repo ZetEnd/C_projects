@@ -1,0 +1,15 @@
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\bin\Debug\net6.0\Numba_1_beginning.exe
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\bin\Debug\net6.0\Numba_1_beginning.deps.json
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\bin\Debug\net6.0\Numba_1_beginning.runtimeconfig.json
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\bin\Debug\net6.0\Numba_1_beginning.dll
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\bin\Debug\net6.0\Numba_1_beginning.pdb
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.csproj.AssemblyReference.cache
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.AssemblyInfoInputs.cache
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.AssemblyInfo.cs
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.csproj.CoreCompileInputs.cache
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.dll
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\refint\Numba_1_beginning.dll
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.pdb
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\Numba_1_beginning.genruntimeconfig.cache
+E:\Programs_VS_2022\Learning_C#\Lesson_1\Numba_1_beginning\obj\Debug\net6.0\ref\Numba_1_beginning.dll

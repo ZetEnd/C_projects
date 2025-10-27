@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Numba_1_beginning/1.0.0": {
+        "runtime": {
+          "Numba_1_beginning.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Numba_1_beginning/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

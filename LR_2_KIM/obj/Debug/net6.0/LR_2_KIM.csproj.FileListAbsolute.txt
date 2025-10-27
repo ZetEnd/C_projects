@@ -1,0 +1,15 @@
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.csproj.AssemblyReference.cache
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.AssemblyInfoInputs.cache
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.AssemblyInfo.cs
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.csproj.CoreCompileInputs.cache
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\bin\Debug\net6.0\LR_2_KIM.exe
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\bin\Debug\net6.0\LR_2_KIM.deps.json
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\bin\Debug\net6.0\LR_2_KIM.runtimeconfig.json
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\bin\Debug\net6.0\LR_2_KIM.dll
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\bin\Debug\net6.0\LR_2_KIM.pdb
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.dll
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\refint\LR_2_KIM.dll
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.pdb
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\LR_2_KIM.genruntimeconfig.cache
+E:\Programs_VS_2022\Learning_C#\LR_2_KIM\obj\Debug\net6.0\ref\LR_2_KIM.dll
